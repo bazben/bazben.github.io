@@ -122,11 +122,13 @@
             flex-wrap: wrap;
             margin-bottom: 30px;
         }
+        h2{color: skyblue}
 
         .role-badge {
             background: rgba(255, 204, 0, 0.08);
             border: 1px solid rgba(255, 204, 0, 0.3);
             color: var(--gold);
+            text-decoration: none;
             padding: 8px 18px;
             border-radius: 50px;
             font-weight: 600;
@@ -182,7 +184,7 @@
 
         .project-badge {
             position: absolute;
-            top: 20px;
+            bottom: 20px;
             right: 20px;
             background: var(--gold);
             color: #000;
@@ -205,8 +207,7 @@
             margin-bottom: 15px;
             color: #ffe680;
         }
-.img {
-}
+
 .img img {
     width: 10rem;
     border: 1px solid #ffe680;
